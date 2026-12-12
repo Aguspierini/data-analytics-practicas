@@ -23,7 +23,7 @@ INSERT INTO sales VALUES (1010, '2024-03-20', 205, 304, 'Teclado Mecánico',   '
 
 --Consulta 1 - Exploración general
 
-SELECT * sales; 
+SELECT * FROM sales; 
 --usamos SELECT * cuando queremos ver todas las columnas de la tabla sales no tiene sentido usarlo si queremos solo una o dos columnas
 
 --Consulta 2 - Selección específica
